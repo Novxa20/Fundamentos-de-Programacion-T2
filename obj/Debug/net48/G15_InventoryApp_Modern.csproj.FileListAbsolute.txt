@@ -1,0 +1,12 @@
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.csproj.AssemblyReference.cache
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.AssemblyInfoInputs.cache
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.AssemblyInfo.cs
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.csproj.CoreCompileInputs.cache
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.MainForm.resources
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.csproj.GenerateResource.cache
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\bin\Debug\net48\G15_InventoryApp_Modern.exe.config
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\bin\Debug\net48\G15_InventoryApp_Modern.exe
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\bin\Debug\net48\G15_InventoryApp_Modern.pdb
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.exe
+C:\Users\novoa\OneDrive\Documentos\Novoa\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.pdb
